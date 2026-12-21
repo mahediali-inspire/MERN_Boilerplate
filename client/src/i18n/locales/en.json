@@ -1,0 +1,17 @@
+{
+  "common": { "add": "Add", "edit": "Edit", "delete": "Delete", "cancel": "Cancel", "save": "Save", "loading": "Loading...", "logout": "Logout" },
+  "auth": { "title": "Sign in", "username": "Username", "password": "Password", "submit": "Sign in", "failed": "Could not sign in" },
+  "home": { "title": "Home", "welcome": "Welcome" },
+  "thing": {
+    "title": "Things",
+    "name": "Name",
+    "published": "Published",
+    "loadFailed": "Could not load things",
+    "saveFailed": "Could not save the thing",
+    "deleteFailed": "Could not delete the thing",
+    "created": "Thing created",
+    "updated": "Thing updated",
+    "deleted": "Thing deleted",
+    "empty": "Nothing here yet"
+  }
+}
